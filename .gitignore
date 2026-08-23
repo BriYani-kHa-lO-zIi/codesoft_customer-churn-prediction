@@ -30,3 +30,4 @@ data/Churn_Modelling.csv
 data/.ipynb_checkpoints
 
 artifacts/customer_churn_risk.csv
+artifacts/random_forest_model.pklartifacts/random_forest_model.pkl
