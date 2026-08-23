@@ -1,34 +1,41 @@
+# Python
 __pycache__/
 *.py[cod]
 *.so
+
+# Virtual environments
 .venv/
 venv/
 env/
 ENV/
 
+# Jupyter
 .ipynb_checkpoints/
 
-*.egg-info/
-dist/
-build/
-
+# IDEs
 .vscode/
 .idea/
 
+# OS files
 .DS_Store
 Thumbs.db
 
+# Logs
 *.log
 
+# Environment variables
 .env
 .env.*
 
+# Temporary files
 *.tmp
 *.temp
 
-data/Churn_Modelling.csv
-data/.ipynb_checkpoints
+# Dataset
+data/*.csv
 
+# Generated prediction output
 artifacts/customer_churn_risk.csv
-artifacts/random_forest_model.pklartifacts/random_forest_model.pkl
+
+# Large model
 artifacts/random_forest_model.pkl
